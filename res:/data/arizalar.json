@@ -1,0 +1,26 @@
+[
+  {
+    "kategori": "Makine Elektrik",
+    "zorluk": "Çok kolay",
+    "ariza_adi": "Sigorta atması #1",
+    "ekipmanlar": [
+      "Tornavida seti",
+      "Alyan takımı",
+      "Multimetre"
+    ],
+    "tamir_suresi": 5,
+    "odul": 100
+  },
+  {
+    "kategori": "Makine Elektrik",
+    "zorluk": "Çok kolay",
+    "ariza_adi": "İşaret lambası arızası #2",
+    "ekipmanlar": [
+      "Tornavida seti",
+      "Alyan takımı",
+      "İzolasyon test cihazı"
+    ],
+    "tamir_suresi": 7,
+    "odul": 200
+  }
+]
